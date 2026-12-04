@@ -72,7 +72,7 @@
 			</dict>
 			<dict>
 				<key>Comment</key>
-				<string>Wake &amp; Keep-Alive RTX 3050 on PEG1 (v5: ACPICA-2016 safe + DDBG telemetry)</string>
+				<string>Wake &amp; Keep-Alive RTX 3050 on PEG1 (v6: retry ~2s + neutralise PEGP._PS3/_OFF + DDBG telemetry)</string>
 				<key>Enabled</key>
 				<true/>
 				<key>Path</key>
@@ -426,6 +426,84 @@
 				<key>Replace</key>
 				<data>
 				UF8UDlhQUjMApBIGAVA=
+				</data>
+				<key>ReplaceMask</key>
+				<data>
+				</data>
+				<key>Skip</key>
+				<integer>0</integer>
+				<key>TableLength</key>
+				<integer>0</integer>
+				<key>TableSignature</key>
+				<data>
+				U1NEVA==
+				</data>
+			</dict>
+			<dict>
+				<key>Base</key>
+				<string></string>
+				<key>BaseSkip</key>
+				<integer>0</integer>
+				<key>Comment</key>
+				<string>PEGP._PS3 to XPS3 (SSDT10 - neutralise PEGP _PS3 power-off on Darwin, SSDT-dGPU-On v6)</string>
+				<key>Count</key>
+				<integer>1</integer>
+				<key>Enabled</key>
+				<true/>
+				<key>Find</key>
+				<data>
+				R1BTFEYEX1BTMwCgPpNPTVBSCgM=
+				</data>
+				<key>Limit</key>
+				<integer>0</integer>
+				<key>Mask</key>
+				<data>
+				</data>
+				<key>OemTableId</key>
+				<data>
+				</data>
+				<key>Replace</key>
+				<data>
+				R1BTFEYEWFBTMwCgPpNPTVBSCgM=
+				</data>
+				<key>ReplaceMask</key>
+				<data>
+				</data>
+				<key>Skip</key>
+				<integer>0</integer>
+				<key>TableLength</key>
+				<integer>0</integer>
+				<key>TableSignature</key>
+				<data>
+				U1NEVA==
+				</data>
+			</dict>
+			<dict>
+				<key>Base</key>
+				<string></string>
+				<key>BaseSkip</key>
+				<integer>0</integer>
+				<key>Comment</key>
+				<string>PEGP._OFF to XOFF (SSDT14 - neutralise PEGP _OFF power cut on Darwin, SSDT-dGPU-On v6)</string>
+				<key>Count</key>
+				<integer>1</integer>
+				<key>Enabled</key>
+				<true/>
+				<key>Find</key>
+				<data>
+				RUcxABQqX09GRghcLwRfU0JfUEMwMFBFRzFQT0ZG
+				</data>
+				<key>Limit</key>
+				<integer>0</integer>
+				<key>Mask</key>
+				<data>
+				</data>
+				<key>OemTableId</key>
+				<data>
+				</data>
+				<key>Replace</key>
+				<data>
+				RUcxABQqWE9GRghcLwRfU0JfUEMwMFBFRzFQT0ZG
 				</data>
 				<key>ReplaceMask</key>
 				<data>
