@@ -72,7 +72,7 @@
 			</dict>
 			<dict>
 				<key>Comment</key>
-				<string>Wake &amp; Keep-Alive RTX 3050 on PEG1 (v5: ACPICA-2016 safe + DDBG telemetry)</string>
+				<string>Wake &amp; Keep-Alive RTX 3050 on PEG1 (v6: retry 2s + neutralise PEGP._PS3/_OFF + DDBG telemetry)</string>
 				<key>Enabled</key>
 				<true/>
 				<key>Path</key>
@@ -426,6 +426,84 @@
 				<key>Replace</key>
 				<data>
 				UF8UDlhQUjMApBIGAVA=
+				</data>
+				<key>ReplaceMask</key>
+				<data>
+				</data>
+				<key>Skip</key>
+				<integer>0</integer>
+				<key>TableLength</key>
+				<integer>0</integer>
+				<key>TableSignature</key>
+				<data>
+				U1NEVA==
+				</data>
+			</dict>
+			<dict>
+				<key>Base</key>
+				<string></string>
+				<key>BaseSkip</key>
+				<integer>0</integer>
+				<key>Comment</key>
+				<string>PEGP._PS3 to XPS3 (SSDT10 - neutralise PEGP _PS3 power-off on Darwin, SSDT-dGPU-On v6)</string>
+				<key>Count</key>
+				<integer>1</integer>
+				<key>Enabled</key>
+				<true/>
+				<key>Find</key>
+				<data>
+				R1BTFEYEX1BTMwCgPpNPTVBSCgM=
+				</data>
+				<key>Limit</key>
+				<integer>0</integer>
+				<key>Mask</key>
+				<data>
+				</data>
+				<key>OemTableId</key>
+				<data>
+				</data>
+				<key>Replace</key>
+				<data>
+				R1BTFEYEWFBTMwCgPpNPTVBSCgM=
+				</data>
+				<key>ReplaceMask</key>
+				<data>
+				</data>
+				<key>Skip</key>
+				<integer>0</integer>
+				<key>TableLength</key>
+				<integer>0</integer>
+				<key>TableSignature</key>
+				<data>
+				U1NEVA==
+				</data>
+			</dict>
+			<dict>
+				<key>Base</key>
+				<string></string>
+				<key>BaseSkip</key>
+				<integer>0</integer>
+				<key>Comment</key>
+				<string>PEGP._OFF to XOFF (SSDT14 - neutralise PEGP _OFF power cut on Darwin, SSDT-dGPU-On v6)</string>
+				<key>Count</key>
+				<integer>1</integer>
+				<key>Enabled</key>
+				<true/>
+				<key>Find</key>
+				<data>
+				RUcxABQqX09GRghcLwRfU0JfUEMwMFBFRzFQT0ZG
+				</data>
+				<key>Limit</key>
+				<integer>0</integer>
+				<key>Mask</key>
+				<data>
+				</data>
+				<key>OemTableId</key>
+				<data>
+				</data>
+				<key>Replace</key>
+				<data>
+				RUcxABQqWE9GRghcLwRfU0JfUEMwMFBFRzFQT0ZG
 				</data>
 				<key>ReplaceMask</key>
 				<data>
@@ -1027,7 +1105,24 @@
 			</dict>
 		</array>
 		<key>Block</key>
-		<array/>
+		<array>
+			<dict>
+				<key>Arch</key>
+				<string>Any</string>
+				<key>Comment</key>
+				<string>Block IONDRVSupport so the firmware framebuffer does not take display 0 from NVRMFB (NullMoth)</string>
+				<key>Enabled</key>
+				<true/>
+				<key>Identifier</key>
+				<string>com.apple.iokit.IONDRVSupport</string>
+				<key>MaxKernel</key>
+				<string></string>
+				<key>MinKernel</key>
+				<string></string>
+				<key>Strategy</key>
+				<string>Exclude</string>
+			</dict>
+		</array>
 		<key>Emulate</key>
 		<dict>
 			<key>Cpuid1Data</key>
@@ -1301,7 +1396,7 @@
 				AAAAAAAAAAAAAAAAAAA=
 				</data>
 				<key>boot-args</key>
-				<string>-v keepsyms=1 debug=0x100 alcid=99 gfxrst=4 nvfb=1 nvaccel=1 amfi_get_out_of_my_way=0x1 amfi=0x80 ipc_control_port_options=0 revpatch=sbvmm</string>
+				<string>-v keepsyms=1 debug=0x100 alcid=99 gfxrst=4 nvfb=1 nvaccel=1 nvfbheads=4 -nvkmsnosmooth amfi_get_out_of_my_way=0x1 amfi=0x80 ipc_control_port_options=0 revpatch=sbvmm</string>
 				<key>csr-active-config</key>
 				<data>
 				QwoAAA==
@@ -1399,34 +1494,34 @@
 			<key>SystemProductName</key>
 			<string>MacBookPro16,2</string>
 			<key>SystemSerialNumber</key>
-			<string>C02C2YY6ML7H</string>
+			<string>C02C2ZW6ML7H</string>
 			<key>SystemUUID</key>
-			<string>475F9483-BA10-453B-8488-90A6B04A7E37</string>
+			<string>913C9958-E904-4DEA-9F59-93B1A00B68B7</string>
 		</dict>
 		<key>Generic</key>
 		<dict>
 			<key>AdviseFeatures</key>
 			<true/>
 			<key>MLB</key>
-			<string>C02001701CDP8PG8C</string>
+			<string>C02001947J9P8PG4Q</string>
 			<key>MaxBIOSVersion</key>
 			<false/>
 			<key>ProcessorType</key>
 			<integer>0</integer>
 			<key>ROM</key>
 			<data>
-			8yi1Sn43
+			qZO4P0kJ
 			</data>
 			<key>SpoofVendor</key>
 			<false/>
 			<key>SystemMemoryStatus</key>
 			<string>Auto</string>
 			<key>SystemProductName</key>
-			<string>MacBookPro16,2</string>
+			<string>iMacPro1,1</string>
 			<key>SystemSerialNumber</key>
-			<string>C02C2YY6ML7H</string>
+			<string>C02C2ZW6ML7H</string>
 			<key>SystemUUID</key>
-			<string>475F9483-BA10-453B-8488-90A6B04A7E37</string>
+			<string>913C9958-E904-4DEA-9F59-93B1A00B68B7</string>
 		</dict>
 		<key>PlatformNVRAM</key>
 		<dict>
@@ -1441,15 +1536,15 @@
 			f////wgAAAA=
 			</data>
 			<key>MLB</key>
-			<string>C02001701CDP8PG8C</string>
+			<string>C02001947J9P8PG4Q</string>
 			<key>ROM</key>
 			<data>
-			8yi1Sn43
+			qZO4P0kJ
 			</data>
 			<key>SystemSerialNumber</key>
-			<string>C02C2YY6ML7H</string>
+			<string>C02C2ZW6ML7H</string>
 			<key>SystemUUID</key>
-			<string>475F9483-BA10-453B-8488-90A6B04A7E37</string>
+			<string>913C9958-E904-4DEA-9F59-93B1A00B68B7</string>
 		</dict>
 		<key>SMBIOS</key>
 		<dict>
@@ -1468,7 +1563,7 @@
 			<key>BoardProduct</key>
 			<string>Mac-5F9802EFE386AA28</string>
 			<key>BoardSerialNumber</key>
-			<string>C02001701CDP8PG8C</string>
+			<string>C02001947J9P8PG4Q</string>
 			<key>BoardType</key>
 			<integer>10</integer>
 			<key>BoardVersion</key>
@@ -1478,7 +1573,7 @@
 			<key>ChassisManufacturer</key>
 			<string></string>
 			<key>ChassisSerialNumber</key>
-			<string>C02C2YY6ML7H</string>
+			<string>C02C2ZW6ML7H</string>
 			<key>ChassisType</key>
 			<integer>9</integer>
 			<key>ChassisVersion</key>
@@ -1507,9 +1602,9 @@
 			<key>SystemSKUNumber</key>
 			<string></string>
 			<key>SystemSerialNumber</key>
-			<string>C02C2YY6ML7H</string>
+			<string>C02C2ZW6ML7H</string>
 			<key>SystemUUID</key>
-			<string>475F9483-BA10-453B-8488-90A6B04A7E37</string>
+			<string>913C9958-E904-4DEA-9F59-93B1A00B68B7</string>
 			<key>SystemVersion</key>
 			<string>1.0</string>
 		</dict>

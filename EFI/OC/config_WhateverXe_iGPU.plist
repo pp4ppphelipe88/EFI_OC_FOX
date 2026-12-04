@@ -521,7 +521,19 @@
 	<key>DeviceProperties</key>
 	<dict>
 		<key>Add</key>
-		<dict/>
+		<dict>
+			<key>PciRoot(0x0)/Pci(0x2,0x0)</key>
+			<dict>
+				<key>framebuffer-patch-enable</key>
+				<data>
+				AQAAAA==
+				</data>
+				<key>framebuffer-stolenmem</key>
+				<data>
+				AADAAw==
+				</data>
+			</dict>
+		</dict>
 		<key>Delete</key>
 		<dict/>
 	</dict>
@@ -1479,23 +1491,23 @@
 			<key>SystemProductName</key>
 			<string>MacBookPro16,2</string>
 			<key>SystemSerialNumber</key>
-			<string>C02C2YY6ML7H</string>
+			<string>C02C2ZW6ML7H</string>
 			<key>SystemUUID</key>
-			<string>475F9483-BA10-453B-8488-90A6B04A7E37</string>
+			<string>913C9958-E904-4DEA-9F59-93B1A00B68B7</string>
 		</dict>
 		<key>Generic</key>
 		<dict>
 			<key>AdviseFeatures</key>
 			<true/>
 			<key>MLB</key>
-			<string>C02001701CDP8PG8C</string>
+			<string>C02001947J9P8PG4Q</string>
 			<key>MaxBIOSVersion</key>
 			<false/>
 			<key>ProcessorType</key>
 			<integer>0</integer>
 			<key>ROM</key>
 			<data>
-			8yi1Sn43
+			qZO4P0kJ
 			</data>
 			<key>SpoofVendor</key>
 			<false/>
@@ -1504,9 +1516,9 @@
 			<key>SystemProductName</key>
 			<string>MacBookPro16,2</string>
 			<key>SystemSerialNumber</key>
-			<string>C02C2YY6ML7H</string>
+			<string>C02C2ZW6ML7H</string>
 			<key>SystemUUID</key>
-			<string>475F9483-BA10-453B-8488-90A6B04A7E37</string>
+			<string>913C9958-E904-4DEA-9F59-93B1A00B68B7</string>
 		</dict>
 		<key>PlatformNVRAM</key>
 		<dict>
@@ -1521,15 +1533,15 @@
 			f////wgAAAA=
 			</data>
 			<key>MLB</key>
-			<string>C02001701CDP8PG8C</string>
+			<string>C02001947J9P8PG4Q</string>
 			<key>ROM</key>
 			<data>
-			8yi1Sn43
+			qZO4P0kJ
 			</data>
 			<key>SystemSerialNumber</key>
-			<string>C02C2YY6ML7H</string>
+			<string>C02C2ZW6ML7H</string>
 			<key>SystemUUID</key>
-			<string>475F9483-BA10-453B-8488-90A6B04A7E37</string>
+			<string>913C9958-E904-4DEA-9F59-93B1A00B68B7</string>
 		</dict>
 		<key>SMBIOS</key>
 		<dict>
@@ -1548,7 +1560,7 @@
 			<key>BoardProduct</key>
 			<string>Mac-5F9802EFE386AA28</string>
 			<key>BoardSerialNumber</key>
-			<string>C02001701CDP8PG8C</string>
+			<string>C02001947J9P8PG4Q</string>
 			<key>BoardType</key>
 			<integer>10</integer>
 			<key>BoardVersion</key>
@@ -1558,7 +1570,7 @@
 			<key>ChassisManufacturer</key>
 			<string></string>
 			<key>ChassisSerialNumber</key>
-			<string>C02C2YY6ML7H</string>
+			<string>C02C2ZW6ML7H</string>
 			<key>ChassisType</key>
 			<integer>9</integer>
 			<key>ChassisVersion</key>
@@ -1587,9 +1599,9 @@
 			<key>SystemSKUNumber</key>
 			<string></string>
 			<key>SystemSerialNumber</key>
-			<string>C02C2YY6ML7H</string>
+			<string>C02C2ZW6ML7H</string>
 			<key>SystemUUID</key>
-			<string>475F9483-BA10-453B-8488-90A6B04A7E37</string>
+			<string>913C9958-E904-4DEA-9F59-93B1A00B68B7</string>
 			<key>SystemVersion</key>
 			<string>1.0</string>
 		</dict>
