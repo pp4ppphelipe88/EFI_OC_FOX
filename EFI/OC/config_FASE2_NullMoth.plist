@@ -72,7 +72,7 @@
 			</dict>
 			<dict>
 				<key>Comment</key>
-				<string>Wake &amp; Keep-Alive RTX 3050 on PEG1 (v6: retry ~2s + neutralise PEGP._PS3/_OFF + DDBG telemetry)</string>
+				<string>Wake &amp; Keep-Alive RTX 3050 on PEG1 (v6: retry 2s + neutralise PEGP._PS3/_OFF + DDBG telemetry)</string>
 				<key>Enabled</key>
 				<true/>
 				<key>Path</key>
